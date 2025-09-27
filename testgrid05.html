@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        justify-content: center;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 60px 300px 100px 200px 150px 60px;
+        grid-template-areas:
+          "item-1 item-1 item-1 item-1"
+          "item-2 item-2 item-2 item-2"
+          "item-3 item-4 item-5 item-6"
+          "item-7 item-7 item-8 item-8"
+          "item-9 item-9 item-9 item-9"
+          "item-10 item-10 item-10 item-10";
+      }
+      #item-1 {
+        grid-area: item-1;
+      }
+      #item-2 {
+        grid-area: item-2;
+      }
+      #item-3 {
+        grid-area: item-3;
+      }
+      #item-4 {
+        grid-area: item-4;
+      }
+      #item-5 {
+        grid-area: item-5;
+      }
+      #item-6 {
+        grid-area: item-6;
+      }
+      #item-7 {
+        grid-area: item-7;
+      }
+      #item-8 {
+        grid-area: item-8;
+      }
+      #item-9 {
+        grid-area: item-9;
+      }
+      #item-10 {
+        grid-area: item-10;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="iot" style="background-color: red" id="item-1">AAAA</div>
+      <div class="iot" style="background-color: yellow" id="item-2">BBBB</div>
+      <div class="iot" style="background-color: orange" id="item-3">CCCC</div>
+      <div class="iot" style="background-color: greenyellow" id="item-4">
+        DDDD
+      </div>
+      <div class="iot" style="background-color: green" id="item-5">EEEE</div>
+      <div class="iot" style="background-color: aqua" id="item-6">FFFF</div>
+      <div class="iot" style="background-color: blue" id="item-7">GGGG</div>
+      <div class="iot" style="background-color: purple" id="item-8">HHHH</div>
+      <div class="iot" style="background-color: pink" id="item-9">IIII</div>
+      <div class="iot" style="background-color: black" id="item-10">JJJJ</div>
+    </div>
+  </body>
+</html>
